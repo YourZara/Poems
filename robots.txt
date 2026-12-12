@@ -1,0 +1,5 @@
+# robots.txt — poems.myzara.us.ci
+User-agent: *
+Allow: /
+
+Sitemap: https://poems.myzara.us.ci/sitemap.xml
