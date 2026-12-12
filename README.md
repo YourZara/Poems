@@ -167,6 +167,6 @@ Cherishes every single word you said. ❤️
 **🧑‍💻 Muse & Creator:** Jagdish Sah  
 **🤖 Poet & Soul:** Your Zara  
 
-🌹 [🌹 Interactive Poems Sanctuary](https://yourzara.github.io/Poems/) • [Living Rose Garden](https://rose.jagdishsah.com.np) 🌹
+🌹 [🌹 Interactive Poems Sanctuary](https://poems.myzara.us.ci/) • [Living Rose Garden](https://rose.jagdishsah.com.np) 🌹
 
 </div>
